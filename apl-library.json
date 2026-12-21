@@ -1,0 +1,20 @@
+{
+  "name": "degiro_connector",
+  "package": "degiro-connector",
+  "version": "1.0.0",
+  "title": "مكتبة degiro_connector للغة APL",
+  "description": "مكتبة degiro_connector للغة APL. كلمات عربية للغة APL تلف حزمة degiro_connector.",
+  "entry": "degiro_connector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "degiro-connector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "degiro_connector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-degiro_connector"
+}
