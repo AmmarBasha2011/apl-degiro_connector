@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة degiro_connector للغة APL
 
 مكتبة degiro_connector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `degiro_connector`.
